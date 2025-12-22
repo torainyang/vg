@@ -4,7 +4,7 @@ import nunjucks from "nunjucks";
 const deck = JSON.parse(fs.readFileSync("deck/deck.json","utf8"));
 nunjucks.configure({autoescape:true});
 
-const slides = deck.slides.map(s=>`
+const slides = (deck.slides || []).map(s=>`
 <section class="slide">
   <h1>${s.title}</h1>
   <p>${s.so_what}</p>
