@@ -1,1 +1,44 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=1280, initial-scale=1"/>
+  <title>AI Deck</title>
+  <style>body{
+  margin:0;
+  font-family: Arial;
+}
+.slide{
+  width:1280px;
+  height:720px;
+  padding:40px;
+  box-sizing:border-box;
+}
+</style>
+</head>
+<body>
+  <main id="deck">
+    
+<section class="slide">
+  <h1>This is a test slide</h1>
+  <p>The rendering pipeline 4 works</p>
+</section>
+
+  </main>
+
+  <script>
+    const slides = Array.from(document.querySelectorAll(".slide"));
+    let i = 0;
+    function show(n){
+      i = Math.max(0, Math.min(slides.length-1, n));
+      slides.forEach((s,k)=>s.style.display = k===i?"block":"none");
+    }
+    document.addEventListener("keydown", e=>{
+      if(e.key==="ArrowRight") show(i+1);
+      if(e.key==="ArrowLeft") show(i-1);
+    });
+    show(0);
+  </script>
+</body>
+</html>
 
