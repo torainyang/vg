@@ -1,1 +1,15 @@
+/sources/
+  urls.md              # 你贴链接/摘录入口（可混合）
+  notes.md             # 你自己的零散笔记（可选）
+/deck/
+  deck.json            # AI 的结构化页面清单（系统真源）
+/template/
+  base.html            # 你的 McK HTML 模板（锁死风格）
+/dist/
+  index.html           # 生成产物（GitHub Pages 用）
+/tools/
+  render.js            # 渲染器：deck.json -> dist/index.html
+  validate.js          # 轻校验：页数、长度、无滚动条等
+/.github/workflows/
+  build-deck.yml
 
