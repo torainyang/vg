@@ -1,18 +1,16 @@
 {
-"deck": {
-"title": "Five Bold Moves to Rapidly Transform Culture",
 "slides": [
 {
 "slide_number": 1,
-"title": "Culture Is the Strategy Bottleneck",
-"judgment": "Most transformations fail not because of strategy or talent, but because culture moves too slowly for today’s performance demands.",
+"title": "Why Culture Is the Constraint",
+"judgment": "In most organizations, culture—not strategy or capital—is now the primary limiter of performance and speed.",
 "diagram_type": "MESSAGE",
 "content": {
-"headline": "Culture is now the rate-limiter of enterprise performance",
+"headline": "Culture has become the binding constraint on value creation",
 "key_points": [
-"Digital, AI, and operating-model shifts outpace cultural adaptation",
-"Traditional change programs optimize alignment, not speed",
-"Winning organizations treat culture as a managed system, not a belief set"
+"Strategy and technology cycles are accelerating faster than behavioral change",
+"Traditional change programs are too slow and too abstract",
+"Winning organizations treat culture as a hard system to be engineered"
 ]
 },
 "fallback_layout": "PYRAMID",
@@ -20,28 +18,28 @@
 },
 {
 "slide_number": 2,
-"title": "What Actually Shapes Culture",
-"judgment": "Culture changes only when leadership behavior, formal systems, and daily work signals are rewired together.",
+"title": "What Truly Drives Culture",
+"judgment": "Culture is shaped by what leaders do, reward, and reinforce—not by what they say.",
 "diagram_type": "DRIVER_TREE",
 "content": {
-"root_driver": "Observed behaviors at scale",
+"root_driver": "Repeated behaviors at scale",
 "level_1_drivers": [
 "Leadership role modeling",
-"Performance and incentive systems",
-"Operating mechanisms and routines"
+"Formal systems and incentives",
+"Day-to-day operating mechanisms"
 ],
 "level_2_examples": {
 "Leadership role modeling": [
 "Decisions under pressure",
-"What leaders tolerate or shut down"
+"Visible trade-offs"
 ],
-"Performance and incentive systems": [
+"Formal systems and incentives": [
 "Promotion criteria",
-"Consequences for failure"
+"Performance consequences"
 ],
-"Operating mechanisms and routines": [
-"Meeting cadences",
-"Resource allocation processes"
+"Day-to-day operating mechanisms": [
+"Meeting norms",
+"Resource allocation"
 ]
 }
 },
@@ -50,19 +48,19 @@
 },
 {
 "slide_number": 3,
-"title": "How Culture Really Shifts",
-"judgment": "Sustainable culture change follows a repeatable loop, not a one-time intervention.",
+"title": "How Culture Actually Changes",
+"judgment": "Culture shifts through a closed loop of behavior definition, system reinforcement, and consequence management.",
 "diagram_type": "FLOW",
 "content": {
 "steps": [
-"Define a small set of critical behaviors",
-"Hard-wire behaviors into formal mechanisms",
-"Role-model and reinforce in real work",
-"Measure, course-correct, and reset expectations"
+"Specify a small set of critical behaviors",
+"Embed behaviors into systems and routines",
+"Role-model in real work situations",
+"Measure, reinforce, and correct relentlessly"
 ],
 "failure_points": [
-"Over-communicating values without system changes",
-"Training without consequences"
+"Over-investing in communication",
+"Under-investing in consequences"
 ]
 },
 "fallback_layout": "ROADMAP",
@@ -70,17 +68,17 @@
 },
 {
 "slide_number": 4,
-"title": "Not All Culture Change Is Equal",
-"judgment": "Organizations must choose between symbolic culture programs and performance-embedded culture rewiring.",
+"title": "The Culture Transformation Trap",
+"judgment": "Most culture programs fail because they optimize for alignment instead of performance impact.",
 "diagram_type": "MATRIX_2X2",
 "content": {
-"x_axis": "Degree of system integration",
-"y_axis": "Behavioral impact on performance",
+"x_axis": "System integration",
+"y_axis": "Performance impact",
 "quadrants": {
-"Low integration / Low impact": "Values posters and town halls",
-"Low integration / High impact": "Heroic leaders and pockets of excellence",
-"High integration / Low impact": "Process-heavy but behavior-light transformations",
-"High integration / High impact": "Culture embedded in how work gets done"
+"Low integration / Low impact": "Values campaigns",
+"Low integration / High impact": "Isolated star leaders",
+"High integration / Low impact": "Process-heavy bureaucracy",
+"High integration / High impact": "Behavior-driven performance cultures"
 }
 },
 "fallback_layout": "GRID",
@@ -88,19 +86,19 @@
 },
 {
 "slide_number": 5,
-"title": "From Intent to Impact",
-"judgment": "The real shift is moving culture from an aspiration to an operating advantage.",
+"title": "From Symbolism to Advantage",
+"judgment": "The real shift is turning culture from a narrative into an operating advantage.",
 "diagram_type": "BEFORE_AFTER",
 "content": {
 "before": {
-"culture_definition": "Stated values and norms",
-"change_method": "Communications and training",
-"accountability": "Diffuse and informal"
+"culture_view": "Shared values and beliefs",
+"change_levers": "Training and communication",
+"accountability": "Implicit"
 },
 "after": {
-"culture_definition": "Repeatable behaviors tied to results",
-"change_method": "System and role redesign",
-"accountability": "Explicit, measured, enforced"
+"culture_view": "Observable behaviors linked to results",
+"change_levers": "Systems, roles, and incentives",
+"accountability": "Explicit and enforced"
 }
 },
 "fallback_layout": "PYRAMID",
@@ -108,41 +106,41 @@
 },
 {
 "slide_number": 6,
-"title": "The Five Bold Moves",
-"judgment": "Leadership must make explicit, non-negotiable choices to rewire culture at speed.",
+"title": "Five Bold Moves Leaders Must Make",
+"judgment": "Culture only moves when leaders make explicit, uncomfortable choices.",
 "diagram_type": "OPTIONS",
 "content": {
 "options": [
-"Focus on a few critical behaviors, not broad value sets",
-"Hard-wire behavior into performance management",
-"Role-model from the top with visible trade-offs",
-"Build reinforcement loops into daily operations",
-"Measure culture like a business KPI"
+"Focus on a few mission-critical behaviors",
+"Hard-wire behaviors into performance management",
+"Model trade-offs visibly at the top",
+"Build reinforcement into daily operations",
+"Measure culture like a business metric"
 ],
-"recommended_choice": "Pursue all five moves in parallel, starting with leadership behavior and incentives"
+"recommended_choice": "Execute all five moves, starting with leadership behavior and incentives"
 },
 "fallback_layout": "MESSAGE",
 "confidence": 0.65
 },
 {
 "slide_number": 7,
-"title": "Where to Invest First",
-"judgment": "Culture transformation succeeds only when a few high-leverage capabilities are prioritized over broad change.",
+"title": "Where to Focus First",
+"judgment": "Only a handful of capabilities account for most culture outcomes.",
 "diagram_type": "HEATMAP",
 "content": {
 "capabilities": [
 "Leadership effectiveness",
 "Performance management",
-"Decision rights and governance",
+"Decision rights",
 "Talent mobility",
-"Learning and feedback loops"
+"Learning systems"
 ],
 "priority_levels": {
 "Leadership effectiveness": "High",
 "Performance management": "High",
-"Decision rights and governance": "Medium",
+"Decision rights": "Medium",
 "Talent mobility": "Medium",
-"Learning and feedback loops": "Low"
+"Learning systems": "Low"
 }
 },
 "fallback_layout": "MATRIX_2X2",
@@ -150,18 +148,18 @@
 },
 {
 "slide_number": 8,
-"title": "A Pragmatic Path Forward",
-"judgment": "Culture change should be sequenced for momentum, not perfection.",
+"title": "Sequencing for Momentum",
+"judgment": "Culture change succeeds when sequenced for speed and credibility, not comprehensiveness.",
 "diagram_type": "ROADMAP",
 "content": {
 "phases": [
 {
 "phase": "0–90 days",
-"focus": "Define critical behaviors and reset leadership expectations"
+"focus": "Define behaviors and reset leadership expectations"
 },
 {
 "phase": "3–9 months",
-"focus": "Embed behaviors into performance and operating systems"
+"focus": "Embed behaviors into systems and routines"
 },
 {
 "phase": "9–18 months",
@@ -175,19 +173,19 @@
 {
 "slide_number": 9,
 "title": "How Leaders Stay in Control",
-"judgment": "What gets measured and governed determines whether culture change sticks.",
+"judgment": "Culture sticks only when it is governed with the same rigor as financial performance.",
 "diagram_type": "SCORECARD",
 "content": {
 "metrics": [
-"Behavioral adoption rates",
+"Behavior adoption rates",
 "Leadership role-modeling signals",
-"Performance outcomes linked to behaviors",
+"Performance outcomes",
 "Talent and engagement indicators"
 ],
 "governance": [
-"Quarterly leadership reviews",
-"Clear owners for each behavior",
-"Explicit consequences for non-adoption"
+"Regular leadership reviews",
+"Clear ownership of behaviors",
+"Visible consequences for non-adoption"
 ]
 },
 "fallback_layout": "GRID",
@@ -195,21 +193,20 @@
 },
 {
 "slide_number": 10,
-"title": "Executive Imperative",
-"judgment": "Culture transformation is a CEO-led, system-wide intervention—or it is theater.",
+"title": "CEO-Level Call to Action",
+"judgment": "Culture transformation is a CEO-led system redesign—or it will fail.",
 "diagram_type": "MESSAGE",
 "content": {
-"headline": "Decide, hard-wire, and hold the line",
+"headline": "Engineer culture like a core business system",
 "actions": [
-"Name the few behaviors that matter most",
+"Choose the few behaviors that matter most",
 "Align systems to reward and punish accordingly",
-"Model relentlessly and visibly",
-"Review culture with the same rigor as financial performance"
+"Model relentlessly at the top",
+"Review culture with the same discipline as P&L"
 ]
 },
 "fallback_layout": "PYRAMID",
 "confidence": 0.7
 }
 ]
-}
 }
