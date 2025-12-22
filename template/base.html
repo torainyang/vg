@@ -1,1 +1,29 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=1280, initial-scale=1"/>
+  <title>AI Deck</title>
+  <style>{% include "template/base.css" %}</style>
+</head>
+<body>
+  <main id="deck">
+    {{ slides | safe }}
+  </main>
+
+  <script>
+    const slides = Array.from(document.querySelectorAll(".slide"));
+    let i = 0;
+    function show(n){
+      i = Math.max(0, Math.min(slides.length-1, n));
+      slides.forEach((s,k)=>s.style.display = k===i?"block":"none");
+    }
+    document.addEventListener("keydown", e=>{
+      if(e.key==="ArrowRight") show(i+1);
+      if(e.key==="ArrowLeft") show(i-1);
+    });
+    show(0);
+  </script>
+</body>
+</html>
 
