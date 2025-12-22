@@ -56,3 +56,4 @@ OUTPUT FORMAT
 - confidence for every slide must be ≥ 0.4.
 - Include fallback layout when reasonable.
 - No extra text before or after the JSON.
+- Ensure the output includes a top-level "slides" array with exactly 10 items.
