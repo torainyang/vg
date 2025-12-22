@@ -1,11 +1,215 @@
 {
-  "meta": {
-    "title": "Test Deck"
-  },
-  "slides": [
-    {
-      "title": "This is a test slide",
-      "so_what": "The rendering pipeline 1 works"
-    }
-  ]
+"deck": {
+"title": "Five Bold Moves to Rapidly Transform Culture",
+"slides": [
+{
+"slide_number": 1,
+"title": "Culture Is the Strategy Bottleneck",
+"judgment": "Most transformations fail not because of strategy or talent, but because culture moves too slowly for today’s performance demands.",
+"diagram_type": "MESSAGE",
+"content": {
+"headline": "Culture is now the rate-limiter of enterprise performance",
+"key_points": [
+"Digital, AI, and operating-model shifts outpace cultural adaptation",
+"Traditional change programs optimize alignment, not speed",
+"Winning organizations treat culture as a managed system, not a belief set"
+]
+},
+"fallback_layout": "PYRAMID",
+"confidence": 0.65
+},
+{
+"slide_number": 2,
+"title": "What Actually Shapes Culture",
+"judgment": "Culture changes only when leadership behavior, formal systems, and daily work signals are rewired together.",
+"diagram_type": "DRIVER_TREE",
+"content": {
+"root_driver": "Observed behaviors at scale",
+"level_1_drivers": [
+"Leadership role modeling",
+"Performance and incentive systems",
+"Operating mechanisms and routines"
+],
+"level_2_examples": {
+"Leadership role modeling": [
+"Decisions under pressure",
+"What leaders tolerate or shut down"
+],
+"Performance and incentive systems": [
+"Promotion criteria",
+"Consequences for failure"
+],
+"Operating mechanisms and routines": [
+"Meeting cadences",
+"Resource allocation processes"
+]
+}
+},
+"fallback_layout": "FLOW",
+"confidence": 0.6
+},
+{
+"slide_number": 3,
+"title": "How Culture Really Shifts",
+"judgment": "Sustainable culture change follows a repeatable loop, not a one-time intervention.",
+"diagram_type": "FLOW",
+"content": {
+"steps": [
+"Define a small set of critical behaviors",
+"Hard-wire behaviors into formal mechanisms",
+"Role-model and reinforce in real work",
+"Measure, course-correct, and reset expectations"
+],
+"failure_points": [
+"Over-communicating values without system changes",
+"Training without consequences"
+]
+},
+"fallback_layout": "ROADMAP",
+"confidence": 0.55
+},
+{
+"slide_number": 4,
+"title": "Not All Culture Change Is Equal",
+"judgment": "Organizations must choose between symbolic culture programs and performance-embedded culture rewiring.",
+"diagram_type": "MATRIX_2X2",
+"content": {
+"x_axis": "Degree of system integration",
+"y_axis": "Behavioral impact on performance",
+"quadrants": {
+"Low integration / Low impact": "Values posters and town halls",
+"Low integration / High impact": "Heroic leaders and pockets of excellence",
+"High integration / Low impact": "Process-heavy but behavior-light transformations",
+"High integration / High impact": "Culture embedded in how work gets done"
+}
+},
+"fallback_layout": "GRID",
+"confidence": 0.6
+},
+{
+"slide_number": 5,
+"title": "From Intent to Impact",
+"judgment": "The real shift is moving culture from an aspiration to an operating advantage.",
+"diagram_type": "BEFORE_AFTER",
+"content": {
+"before": {
+"culture_definition": "Stated values and norms",
+"change_method": "Communications and training",
+"accountability": "Diffuse and informal"
+},
+"after": {
+"culture_definition": "Repeatable behaviors tied to results",
+"change_method": "System and role redesign",
+"accountability": "Explicit, measured, enforced"
+}
+},
+"fallback_layout": "PYRAMID",
+"confidence": 0.7
+},
+{
+"slide_number": 6,
+"title": "The Five Bold Moves",
+"judgment": "Leadership must make explicit, non-negotiable choices to rewire culture at speed.",
+"diagram_type": "OPTIONS",
+"content": {
+"options": [
+"Focus on a few critical behaviors, not broad value sets",
+"Hard-wire behavior into performance management",
+"Role-model from the top with visible trade-offs",
+"Build reinforcement loops into daily operations",
+"Measure culture like a business KPI"
+],
+"recommended_choice": "Pursue all five moves in parallel, starting with leadership behavior and incentives"
+},
+"fallback_layout": "MESSAGE",
+"confidence": 0.65
+},
+{
+"slide_number": 7,
+"title": "Where to Invest First",
+"judgment": "Culture transformation succeeds only when a few high-leverage capabilities are prioritized over broad change.",
+"diagram_type": "HEATMAP",
+"content": {
+"capabilities": [
+"Leadership effectiveness",
+"Performance management",
+"Decision rights and governance",
+"Talent mobility",
+"Learning and feedback loops"
+],
+"priority_levels": {
+"Leadership effectiveness": "High",
+"Performance management": "High",
+"Decision rights and governance": "Medium",
+"Talent mobility": "Medium",
+"Learning and feedback loops": "Low"
+}
+},
+"fallback_layout": "MATRIX_2X2",
+"confidence": 0.6
+},
+{
+"slide_number": 8,
+"title": "A Pragmatic Path Forward",
+"judgment": "Culture change should be sequenced for momentum, not perfection.",
+"diagram_type": "ROADMAP",
+"content": {
+"phases": [
+{
+"phase": "0–90 days",
+"focus": "Define critical behaviors and reset leadership expectations"
+},
+{
+"phase": "3–9 months",
+"focus": "Embed behaviors into performance and operating systems"
+},
+{
+"phase": "9–18 months",
+"focus": "Scale, reinforce, and institutionalize"
+}
+]
+},
+"fallback_layout": "MATURITY",
+"confidence": 0.55
+},
+{
+"slide_number": 9,
+"title": "How Leaders Stay in Control",
+"judgment": "What gets measured and governed determines whether culture change sticks.",
+"diagram_type": "SCORECARD",
+"content": {
+"metrics": [
+"Behavioral adoption rates",
+"Leadership role-modeling signals",
+"Performance outcomes linked to behaviors",
+"Talent and engagement indicators"
+],
+"governance": [
+"Quarterly leadership reviews",
+"Clear owners for each behavior",
+"Explicit consequences for non-adoption"
+]
+},
+"fallback_layout": "GRID",
+"confidence": 0.6
+},
+{
+"slide_number": 10,
+"title": "Executive Imperative",
+"judgment": "Culture transformation is a CEO-led, system-wide intervention—or it is theater.",
+"diagram_type": "MESSAGE",
+"content": {
+"headline": "Decide, hard-wire, and hold the line",
+"actions": [
+"Name the few behaviors that matter most",
+"Align systems to reward and punish accordingly",
+"Model relentlessly and visibly",
+"Review culture with the same rigor as financial performance"
+]
+},
+"fallback_layout": "PYRAMID",
+"confidence": 0.7
+}
+]
+}
 }
