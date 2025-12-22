@@ -1,0 +1,33 @@
+name: Build Deck
+
+on:
+  push:
+    paths:
+      - "deck/**"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - run: npm install nunjucks
+
+      - run: mkdir -p dist
+
+      - run: node tools/render.js
+
+      - name: Commit generated HTML
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@github.com"
+          git add dist/index.html
+          git commit -m "Auto-generate HTML deck" || echo "No changes"
+          git push
