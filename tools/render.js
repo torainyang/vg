@@ -7,7 +7,7 @@ nunjucks.configure({autoescape:true});
 const slides = (deck.slides || []).map(s=>`
 <section class="slide">
   <h1>${s.title}</h1>
-  <p>${s.so_what}</p>
+<p>${s.so_what ?? s.judgment ?? ""}</p>
 </section>
 `).join("");
 
