@@ -1,1 +1,47 @@
+name: Build HTML Deck
+
+on:
+  push:
+    paths:
+      - "sources/**"
+      - "template/**"
+      - "tools/**"
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Install deps
+        run: npm ci
+
+      - name: Generate deck.json (AI step)
+        run: node tools/generate_deck.js
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+
+      - name: Render HTML
+        run: node tools/render.js
+
+      - name: Validate
+        run: node tools/validate.js
+
+      - name: Create PR
+        uses: peter-evans/create-pull-request@v6
+        with:
+          commit-message: "Auto-generate deck"
+          title: "Auto deck update"
+          body: "Generated from updated sources. Please review deck.json diff + rendered HTML."
+          branch: "auto/deck-update"
 
